@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>CV Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,6 +11,7 @@
 </head>
 
 <body>
+<div class="container">
 <nav class="modern-nav">
     <div class="nav-container">
         <div class="nav-logo">
@@ -172,8 +174,8 @@
 </footer>
 
 </div>
-
 <script src="assets/js/script.js"></script>
 
 </body>
+</div>
 </html>
